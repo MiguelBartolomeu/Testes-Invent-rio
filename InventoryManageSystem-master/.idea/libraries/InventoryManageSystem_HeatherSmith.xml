@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="InventoryManageSystem_HeatherSmith">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/InventoryManageSystem_HeatherSmith/dist/InventoryManageSystem_HeatherSmith.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
